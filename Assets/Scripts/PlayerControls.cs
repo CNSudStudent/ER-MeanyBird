@@ -42,8 +42,8 @@ public class PlayerControls : MonoBehaviour
     {
         if (collision.gameObject.tag == "HighSpike" || collision.gameObject.tag == "LowSpike" || collision.gameObject.tag == "Ground")
         {
-            //Game is at a stopping state
-            Time.timeScale = 0;
+            //Game Over function is from the game manager
+            GameObject.Find("GameController").GetComponent<GameController>().GameOver();
         }
     }
 }
